@@ -8,7 +8,7 @@
 I'm **Yair Emmanuel Arciniega Valdez**, a Computational Systems Engineering student at **ESCOM — Instituto Politécnico Nacional (IPN)** (Expected Graduation: July 2029, GPA: 9.58/10).
 
 - Focused on **backend engineering**, **relational databases**, and **computer science fundamentals** (algorithms, operating systems, interpreters).
-- **Competitive Programming:** 8th nationwide in the *Interpolitécnico de Computación* and Top 200 in *ICPC México 2025*.
+- **Competitive Programming:** 8th nationwide in the *Interpolitécnico de Computación* and **172nd** in *ICPC Gran Premio de México 2026*.
 - Currently preparing for **Software Engineering / Backend Internships**.
 
 ---
