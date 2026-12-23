@@ -1,78 +1,74 @@
 <!-- Banner -->
 <p align="center">
-  <img width="1584" height="396" alt="Black and Yellow Web Developer LinkedIn Banner (1)" src="https://github.com/user-attachments/assets/efc99114-795a-4fc0-853f-0b247ff9b25e" />
+  <img width="1584" height="396" alt="Banner" src="https://github.com/user-attachments/assets/efc99114-795a-4fc0-853f-0b247ff9b25e" />
 </p>
 
-## 🎯 About Me
-I’m Yair, an aspiring Software Engineer focused on Backend Development, with a strong interest in applied AI
-I’m passionate about:
-- **Backend Development and scalable architectures**
-- **Competitive Programming & problem-solving**
-- **Algorithms and Data Structures**
-- **AI/NLP integration in real-world systems**
-- **Operating System fundamentals (processes & scheduling)**
+## About Me
 
-I’m focusing on building projects with solid backend engineering to understand how things work, and I plan to combine them with AI in the future.
+I'm **Yair Emmanuel Arciniega Valdez**, a Computational Systems Engineering student at **ESCOM — Instituto Politécnico Nacional (IPN)** (Expected Graduation: July 2029, GPA: 9.58/10).
+
+- Focused on **backend engineering**, **relational databases**, and **computer science fundamentals** (algorithms, operating systems, interpreters).
+- **Competitive Programming:** 8th nationwide in the *Interpolitécnico de Computación* and Top 200 in *ICPC México 2025*.
+- Currently preparing for **Software Engineering / Backend Internships**.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-**Languages:**  
-![Java](https://img.shields.io/badge/Java-orange)
-![Python](https://img.shields.io/badge/Python-C7BA3C?logo=python)
+**Languages**  
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
+**Backend, Web & Databases**  
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 
-**Frameworks:**  
-![Spring](https://img.shields.io/badge/Spring-BFE8A2?logo=spring)
-![Hibernate](https://img.shields.io/badge/Hibernate-C6CFC6?logo=hibernate)
-![FastAPI](https://img.shields.io/badge/FastAPI-D9E889?logo=fastapi)
-
-**Systems & Tools:**  
-![Postman](https://img.shields.io/badge/Postman-F2E5A5?logo=postman)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+**Tools & Testing**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Swagger](https://img.shields.io/badge/OpenAPI-85EA2D?logo=swagger&logoColor=black)
+![JUnit5](https://img.shields.io/badge/JUnit_5-25A162?logo=junit5&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
 
 ---
 
-## 📚 Currently Improving
-- **Backend Architecture with Java (Spring Boot) and Python**
-- **AI/NLP Development using Hugging Face, spaCy, and sentence-transformers**
-- **Data Structures & Algorithms for technical interviews (LeetCode, HackerRank)**
-- **Database Design & Optimization (PostgreSQL, MySQL)**
+## Featured Projects
+
+### [EventOS — ESCOM Academic Event Management Platform](https://github.com/Yair-s-Organization/EventOS)
+*NestJS · TypeScript · TypeORM · PostgreSQL 18 · React 19 · Docker · MinIO (S3) · Selenium*
+- Built backend and database features inside a **12-person Scrum** monorepo (39 documented use cases, 97.1% functional pass rate in Sprint 10 QA).
+- Implemented **venue-change matrices**, **FIFO ticket-reduction workflows** with atomic cancellations, configurable per-subevent capacity limits (**0% overbooking**), and automated email notifications.
+- Migrated private-event invitations to **subevent scope** with shareable token links, batch imports, revocation, and cooldown rules.
+
+### [Hospital Management System ("La Curita")](https://github.com/gameShark1610/Hospital)
+*Java 21 · Spring Boot 3.5 · Spring Data JPA · Spring Security · SQL Server · React 19*
+- Full-stack hospital management platform with a normalized **30+ entity JPA schema** (medical records, allergies, appointments, prescriptions, billing tickets, and audit logs).
+- Role-separated REST controllers (*Doctor, Receptionist, User*), session-based Spring Security (**BCrypt**, CORS), **OpenAPI/Swagger**, and **iTextPDF** generation.
+
+### [jlox — Tree-Walk Interpreter](https://github.com/gameShark1610/Jlox)
+*Java · Recursive-Descent Parsing · AST · Visitor Pattern*
+- Tree-walk interpreter following *Crafting Interpreters*, covering lexical scanning, recursive-descent parsing, automated AST generation (`GenerateAst`), and runtime evaluation.
+- Supports expressions, variables, assignments, `print` statements, **lexical block scoping** (`Environment`), shadowing, and runtime type checking.
+
+### Additional Repositories
+- [**TaskApi**](https://github.com/gameShark1610/TaskApi) — Spring Boot REST API with JWT authentication (`jjwt`), MySQL, Docker Compose, OpenAPI, and JUnit 5/Mockito tests.
+- [**EXPOESCOM_2025_1**](https://github.com/gameShark1610/EXPOESCOM_2025_1) — Animated Round Robin CPU process scheduler simulation in C using dynamic queues.
+- [**Competitive-Programming-**](https://github.com/gameShark1610/Competitive-Programming-) — C++ solutions from Codeforces, CSES, Project Euler, and contests.
 
 ---
 
-## 📌 Featured Projects
+## Connect with Me
 
-### 🚀 Task Management RESTful API *(Java)*
-- **Developed CRUD operations with a layered architecture using DTOs, Services, and Repositories.**
-- **Implemented request/response validation and error handling with Spring Boot best practices.**
-- **Integrated authentication and authorization with Spring Security and JWT.**
-- **Connected to MySQL using Docker for consistent environments.**
-- **Planned Next Steps (Phase 3):** Add Swagger/OpenAPI documentation and deployment configuration.
-
-### 🖥️ Animated OS Process Scheduler *(C)*
-- **Simulated a Round Robin scheduling algorithm using a dynamic queue (TAD Cola).**
-- **Implemented process arrival, execution, and completion with a 1-second quantum.**
-- **Created an animated visualization in Windows CMD to demonstrate scheduling in real-time.**
-- **Designed as an educational tool for understanding operating system fundamentals.**
-
----
-
-## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue)](https://linkedin.com/in/yair-arciniega-58b909257) 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/gameShark1610)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gameShark1610&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=100&section=footer" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yair-arciniega-58b909257)
+[![GitHub](https://img.shields.io/badge/GitHub-gameShark1610-181717?logo=github&logoColor=white)](https://github.com/gameShark1610)
+[![Email](https://img.shields.io/badge/Email-yairarva%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:yairarva@gmail.com)
